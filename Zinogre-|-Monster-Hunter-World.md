@@ -5,8 +5,7 @@
 |:------------:|:----------:|
 |**Especie**| Wyvern de Colmillos|
 |**Elementos**|Elemento Rayo|
-|**Tamaño**|Maximo: 2063,16 cm.|
-||Minimo: 1329,30 cm.|
+|**Tamaño**|2063,16 cm. /1329,30 cm.|
 |**Parientes**|Zinogre Tormenta, Zinogre Estigio|
 
 
