@@ -2,7 +2,7 @@
 * ### ジンオウガ (Jinouga)
 ![](https://vignette.wikia.nocookie.net/monsterhunter/images/f/f4/MHWI-Zinogre_Render_001.png/revision/latest/scale-to-width-down/1000?cb=20190829150309)
 |**Titulo**|Wyvern Lobo del Trueno|
-|------------|:----------:|
+|:------------:|:----------:|
 |**Especie**| Wyvern de Colmillos|
 |**Elementos**|Elemento Rayo|
 |**Tamaño**|Maximo: 2063,16 cm.|
