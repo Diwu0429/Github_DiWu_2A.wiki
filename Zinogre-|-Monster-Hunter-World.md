@@ -1,6 +1,6 @@
 * # Zinogre 
 * ### ジンオウガ (Jinouga)
-![](https://vignette.wikia.nocookie.net/monsterhunter/images/f/f4/MHWI-Zinogre_Render_001.png/revision/latest/scale-to-width-down/1000?cb=20190829150309)
+[![](https://vignette.wikia.nocookie.net/monsterhunter/images/f/f4/MHWI-Zinogre_Render_001.png/revision/latest/scale-to-width-down/1000?cb=20190829150309)](Zinogre-Estigio-|-Monster-Hunter-World)
 |**Titulo**|Wyvern Lobo del Trueno|
 |:------------:|:----------:|
 |**Especie**| Wyvern de Colmillos|
