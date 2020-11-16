@@ -1,6 +1,6 @@
 * # Zinogre Estigio
 * ### ジンオウガ亜種 (Jinouga Ashu)
-![](https://vignette.wikia.nocookie.net/monsterhunterwikiita/images/e/ee/MHWI-Stygian_Zinogre_Render_001.png/revision/latest?cb=20191203141919&path-prefix=it)
+[![](https://vignette.wikia.nocookie.net/monsterhunterwikiita/images/e/ee/MHWI-Stygian_Zinogre_Render_001.png/revision/latest?cb=20191203141919&path-prefix=it)](Zinogre | Monster Hunter World)
 |**Titulo**|Wyvern Lobo Infernal|
 |:------------:|:----------:|
 |**Especie**| Wyvern de Colmillos|
